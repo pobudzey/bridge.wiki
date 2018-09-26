@@ -6,6 +6,6 @@ This project is part of the Software Process course (SOEN 341) at Concordia Univ
 | Name | Email |
 | --- | --- |
 | Maxim Pobudzey | maxim.pobudzey@net4user.com |
-| Badreddine Loulidi | - |
+| Badreddine Loulidi | badred123456@gmail.com |
 | Marc Tohme | - |
 | Jesse Serre | - |
