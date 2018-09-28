@@ -9,4 +9,5 @@ Members present: Maxim, Badreddine and Marc
 
 ## Notes
 * Every member has successfully installed flask
-* Team leader helped everyone understand better git and terminal, also gave some links to checkout videos for more information
+* Team leader helped everyone understand better git and terminal
+* Also gave some links to checkout videos and tutorials for more information about git, flask, etc.
