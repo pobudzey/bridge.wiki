@@ -3,3 +3,4 @@
   * [Sprint #1](https://github.com/pobudzey/bridge/wiki/Sprint-%231)
   * Sprint #2
 * Meetings
+  * Meeting #1
