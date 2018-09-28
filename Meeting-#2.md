@@ -1,7 +1,9 @@
 ## Details
 Date: 26/09/2018
+
 Time: 12:30 am to 1:30 pm
-Members present: Maxim, Badreddine and Marc
+
+Members present: Maxim, Badreddine, Marc and Jesse
 
 ## Objectives
 * Fix issues some members had with installing flask
