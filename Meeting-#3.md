@@ -48,6 +48,10 @@ You can now make a pull request on Github. Once the pull request has been review
 
 `$ git branch -d newBranch`
 
+Update your local repository with the recently merged master branch.
+
+`$ git pull origin master`
+
 
 
 
