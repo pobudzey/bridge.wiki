@@ -1,1 +1,3 @@
-...
+- As a user, you can login with your username and your password being minimum 6 characters long. The password must have at least an uppercase letter, a lowercase letter and a number.
+- If the username or password is invalid when you click on the login button, you are prompted to enter both again. If it is valid, you are directed to the teacher page if you have the role of a teacher and the parent page otherwise. 
+- A checkbox will be checked before the user logs in to see if he wants his username and password to be remembered.
