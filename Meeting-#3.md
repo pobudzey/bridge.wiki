@@ -11,9 +11,8 @@ Type: Video
 * Make an initial pull request
 ## Notes
 * Added a branch protection rule that requires 3 team members to review and approve a pull request before it is merged to the master branch
-* Established a consistent way of contributing to the project:
-
-If someone wishes to work on a particular feature
+* Established a consistent way of contributing to the project
+* Made a [pull request](https://github.com/pobudzey/bridge/pull/1) that was approved by the other team members
 
 
 
