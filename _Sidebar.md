@@ -1,7 +1,7 @@
 * [Home](https://github.com/pobudzey/bridge/wiki/Home)
 * Sprints
   * [Sprint #1](https://github.com/pobudzey/bridge/wiki/Sprint-%231)
-  * Sprint #2
+  * [Sprint #2](https://github.com/pobudzey/bridge/wiki/Sprint-%232)
 * Meetings
   * [Meeting #1](https://github.com/pobudzey/bridge/wiki/Meeting-%231)
   * [Meeting #2](https://github.com/pobudzey/bridge/wiki/Meeting-%232)
