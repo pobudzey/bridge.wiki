@@ -5,6 +5,7 @@ Time: 12:30 am to 1:30 pm
 
 Members present: Maxim, Badreddine, Marc and Jesse
 
+Type: In-person
 ## Objectives
 * Make sure every single member has cloned the repo on their machine and is able to run the basic Flask app
 * Familiarize ourselves with git commands
