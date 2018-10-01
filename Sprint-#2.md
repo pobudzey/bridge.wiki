@@ -5,7 +5,7 @@
 ## As a user, I can log in to my account.
 * **Effort estimation:** 4 hours
 * **Priority:** High
-* **Description:** Once a user has created an account, he can log in to his account by entering his username and password. The database will be parsed and if a matching entry is found, the user is successfully logged in and redirected to the home page. If not, a message is displayed saying that either the username is invalid or the password is incorrect.
+* **Description:** Once a user has created an account, he can log in to his account by entering his user credentials (username and password). The database is then parsed and if a matching entry is found, the user is successfully logged in and redirected to the home page. If not, a message is displayed saying that either the username is invalid or the password is incorrect.
 ## As a user, I can create a post.
 * **Effort estimation:** 8 hours
 * **Priority:** High
