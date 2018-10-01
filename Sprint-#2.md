@@ -6,3 +6,11 @@
 * **Effort estimation:** 4 hours
 * **Priority:** High
 * **Description:** Once a user has created an account, he can log in to his account by entering his username and password. The database will be parsed and if a matching entry is found, the user is successfully logged in and redirected to the home page. If not, a message is displayed saying that either the username is invalid or the password is incorrect.
+## As a user, I can create a post.
+* **Effort estimation:** 8 hours
+* **Priority:** High
+* **Description:** On the home page, a user can enter some text in a textbox and then click on "Submit". This will display the post in a chronological list with all other user posts.
+## As a user, I can comment on a post.
+* **Effort estimation:** 4 hours
+* **Priority:** Medium
+* **Description:** Underneath each post, there is a textbox with an associated "Submit" button. A user can enter some text and click on that button which will show the comment underneath the post.
