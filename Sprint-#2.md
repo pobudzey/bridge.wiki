@@ -8,6 +8,7 @@
 * **Description:** Once a user has created an account, he can log in to his account by entering his user credentials (username and password). The database is then parsed and if a matching entry is found, the user is successfully logged in and redirected to the home page. If not, a message is displayed saying that either the username is invalid or the password is incorrect.
 * **Tasks:**
   * Create a front end for the login screen ([Issue #11](https://github.com/pobudzey/bridge/issues/11))
+  * Connect the login screen to the database to verify the user credentials
 ## As a user, I can create a post.
 * **Effort estimation:** 8 hours
 * **Priority:** High
