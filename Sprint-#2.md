@@ -17,3 +17,7 @@
 * **Effort estimation:** 4 hours
 * **Priority:** Medium
 * **Description:** Underneath each post, there is a textbox with an associated "Submit" button. A user can enter some text and click on that button which will show the comment underneath the post.
+
+***
+## Planned user stories for Sprint #3
+* As a user, I can create either a teacher or a parent account.
