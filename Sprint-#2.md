@@ -22,3 +22,4 @@
 ## Planned user stories for Sprint #3
 * As a user, I can create either a teacher or a parent account.
 * As a user, I can log in to my account and be redirected to a different dashboard depending on the type of my account.
+* As a user, I can privately messaged other users.
