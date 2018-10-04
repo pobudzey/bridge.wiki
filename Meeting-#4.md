@@ -1,18 +1,19 @@
 ## Details
-Date: 02/10/2018
+Date: 01/10/2018
 
-Time: 11:00 am to 12:30 pm
+Time: 11:00 am to 12:00 am
 
 Members present: Maxim, Badreddine, Marc and Jesse
 
+Type: In-person
+
 ## Objectives
-* Get together, help each other and start coding
+* Define and separate tasks
+* Discuss future user stories
 
 ## Notes
-* Made a login page 
-* The team got familiar with branching and push/pull system
-* Created tasks for the second sprint based on the user stories
-* Assigned small tasks for everybody to do for the next day
+* Tasks were defined and created as issues on Github
+* From now on, each commit we make will be linked to a Github issue. This is achieved by passing the issue number inside the commit message like so:`$ git commit -m "message goes here #xx"`
 
 
 
