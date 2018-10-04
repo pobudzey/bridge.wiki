@@ -16,7 +16,9 @@
 ## As a user, I can create a post.
 * **Effort estimation:** 8 hours
 * **Priority:** High
-* **Description:** On the home page, a user can enter some text in a textbox and then click on "Submit". This will display the post in a chronological list with all other user posts.
+* **Description:** On the home page, a user can enter some text in a textbox and then click on "Submit". This will display the post in a chronological list with all other user posts
+* **Tasks:**
+  * Create a database model for posts
 ## As a user, I can comment on a post.
 * **Effort estimation:** 4 hours
 * **Priority:** Medium
