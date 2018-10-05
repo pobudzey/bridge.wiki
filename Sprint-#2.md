@@ -13,7 +13,7 @@
 * **Tasks:**
   * Create a front end for the login screen ([Issue #11](https://github.com/pobudzey/bridge/issues/11))
   * Connect the login screen to the database to verify the user credentials ([Issue #16](https://github.com/pobudzey/bridge/issues/16))
-  * Add password hashing for added security
+  * Add password hashing to avoid storing passwords in plain text ([Issue #21](https://github.com/pobudzey/bridge/issues/21))
 ## As a user, I can create a post.
 * **Effort estimation:** 8 hours
 * **Priority:** High
