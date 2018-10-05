@@ -29,4 +29,6 @@
 ## Planned user stories for Sprint #3
 * As a user, I can create either a teacher or a parent account.
 * As a user, I can log in to my account and be redirected to a different dashboard depending on the type of my account.
-* As a user, I can privately message other users.
+* As a teacher, I can add or delete students from his class.
+* As a teacher, I can privately message the parent of any student in my class.
+* As a parent, I can privately message the teacher of my child.
