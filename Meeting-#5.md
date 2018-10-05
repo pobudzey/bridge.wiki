@@ -5,7 +5,7 @@ Time: 11:00 pm to 11:30 pm
 
 Members present: Maxim, Badreddine, Marc and Jesse
 
-Type:
+Type: Audio
 
 ## Objectives
 * Decide on the type of database we will use
