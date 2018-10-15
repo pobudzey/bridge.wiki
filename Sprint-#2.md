@@ -14,7 +14,7 @@
   * Create a front end for the login screen ([Issue #11](https://github.com/pobudzey/bridge/issues/11))
   * Connect the login screen to the database to verify the user credentials ([Issue #16](https://github.com/pobudzey/bridge/issues/16))
   * Add password hashing to avoid storing passwords in plain text ([Issue #21](https://github.com/pobudzey/bridge/issues/21))
-  * Add page protection by redirecting users to the login page
+  * Add page protection by redirecting users to the login page ([Issue #31](https://github.com/pobudzey/bridge/issues/31))
 ## As a user, I can create a post.
 * **Effort estimation:** 8 hours
 * **Priority:** High
