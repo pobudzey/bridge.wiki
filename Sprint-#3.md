@@ -11,3 +11,9 @@
 * **Description:** If a user is currently logged in to his account, he can click on a 'Log out' button situated on the navigation bar. This button automatically becomes a 'Log in' button the moment the user logs out.
 * **Tasks:**
   * Create a dynamic Log out/Log in button in the navigation bar ([Issue #28](https://github.com/pobudzey/bridge/issues/28))
+## As a user, I can create a post.
+* **SP:** 3
+* **Priority:** High
+* **Description:** On the home page, a user can enter some text in a text box and then click on a button called 'Submit' located right under the text box. This will display the post in a chronological list with all other user posts.
+* **Tasks:**
+  * Create a database model for posts ([Issue #18](https://github.com/pobudzey/bridge/issues/18))
