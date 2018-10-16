@@ -1,3 +1,10 @@
+## As a user, I can create an account.
+* **SP:** 5
+* **Priority:** High
+* **Description:** A user can click on the "Sign Up" button which redirects him to another page. On this page, he can fill out the necessary account creation information (username, password and email) and click on "Sign Up" once again to register. The newly created user's information will then be written to the database and the user is redirected to the Log in page.
+* **Tasks:**
+  * Create a front end for the sign up page ([Issue #23](https://github.com/pobudzey/bridge/issues/23))
+  * Write the new user credentials to the database ([Issue #24](https://github.com/pobudzey/bridge/issues/24))
 ## As a user, I can log out of my account.
 * **SP:** 2
 * **Priority:** High
