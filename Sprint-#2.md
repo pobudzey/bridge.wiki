@@ -5,7 +5,6 @@
 * **Tasks:**
   * Create a front end for the sign up page ([Issue #23](https://github.com/pobudzey/bridge/issues/23))
   * Write the new user credentials to the database ([Issue #24](https://github.com/pobudzey/bridge/issues/24))
-  * Create an email confirmation
 ## As a user, I can log in to my account.
 * **Effort estimation:** 4 hours
 * **Priority:** High
