@@ -8,15 +8,14 @@ Members present: Maxim, Badreddine, Marc and Jesse
 Type: In-person
 
 ## Objectives
-* Decide on what story points we will use and their estimation on the amount of effort.
+* Decide on what story points system we will use so that we consistently correctly estimate the effort
 
 ## Notes
-* We decided to use 6 different story points each having a different amount of effort related to them: 2, 5, 10 and 20.
+* We decided to use the numbers of the Fibonacci sequence as story points
+* This is effective because it will force us to make tougher decisions when debating if a story takes for example 3 or 5 story points
+* It also provides us with a consistent system that will allow us to estimate effort more and more accurately
 
-* 20 points = full sprint of work.
-* 10 points = half a sprint of work.
-* 5 points = A quarter of the sprint of work.
-* 2 points = less than 1 hour of work.
+
 
 
 
