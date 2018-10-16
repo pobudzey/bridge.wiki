@@ -17,3 +17,4 @@
 * **Description:** On the home page, a user can enter some text in a text box and then click on a button called 'Submit' located right under the text box. This will display the post in a chronological list with all other user posts.
 * **Tasks:**
   * Create a database model for posts ([Issue #18](https://github.com/pobudzey/bridge/issues/18))
+  * Create the front end for post submission on the home page
