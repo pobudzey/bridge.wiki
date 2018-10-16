@@ -18,4 +18,4 @@
 * **Tasks:**
   * Create a database model for posts ([Issue #18](https://github.com/pobudzey/bridge/issues/18))
   * Create the front end for post submission on the home page ([Issue #34](https://github.com/pobudzey/bridge/issues/34))
-  * Display posts in chronological order on the home page
+  * Display posts in chronological order on the home page ([Issue #36](https://github.com/pobudzey/bridge/issues/36))
