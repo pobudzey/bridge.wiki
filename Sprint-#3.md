@@ -25,4 +25,4 @@
 * **Description:** A logged in user is able to click on a button called 'Profile' located on the navigation bar. This effectively redirects the user to his profile page where he can see information about his own profile.
 * **Tasks:**
   * Create the front end for the user profile page ([Issue #39](https://github.com/pobudzey/bridge/issues/39))
-  * Add a 'Profile' button on the navigation bar that will redirect the user to his profile
+  * Add a 'Profile' button on the navigation bar that will redirect the user to his profile ([Issue #40](https://github.com/pobudzey/bridge/issues/40))
