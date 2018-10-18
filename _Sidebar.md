@@ -12,6 +12,11 @@
   * [Meeting #5](https://github.com/pobudzey/bridge/wiki/Meeting-%235)
   * [Meeting #6](https://github.com/pobudzey/bridge/wiki/Meeting-%236)
   * [Meeting #7](https://github.com/pobudzey/bridge/wiki/Meeting-%237)
-
-
+  * [Meeting #8](https://github.com/pobudzey/bridge/wiki/Meeting-%238)
+  * [Meeting #9](https://github.com/pobudzey/bridge/wiki/Meeting-%239)
+  * [Meeting #10](https://github.com/pobudzey/bridge/wiki/Meeting-%2310)
+  * [Meeting #11](https://github.com/pobudzey/bridge/wiki/Meeting-%2311)
+  * [Meeting #11](https://github.com/pobudzey/bridge/wiki/Meeting-%2312)
+  * [Meeting #11](https://github.com/pobudzey/bridge/wiki/Meeting-%2313)
+  * [Meeting #11](https://github.com/pobudzey/bridge/wiki/Meeting-%2314)
 
