@@ -1,5 +1,5 @@
 ## Details
-Date: 06/10/2018
+Date: 16/10/2018
 
 Time: 8:00 pm to 10:00 pm
 
