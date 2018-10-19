@@ -1,7 +1,7 @@
 ## Details
 Date: 16/10/2018
 
-Time: 12:00 am to 12:30 am
+Time: 12:00 pm to 12:30 pm
 
 Members present: Maxim, Badreddine, Marc and Jesse
 
