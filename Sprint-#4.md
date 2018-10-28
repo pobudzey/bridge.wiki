@@ -3,6 +3,6 @@
 * **Priority:** High
 * **Description:** ...
 * **Tasks:**
-  * Extend the database to support user-to-user messaging
+  * Extend the database to support user-to-user messaging ([Issue #50](https://github.com/pobudzey/bridge/issues/50))
   * Create the front end ('Message' button on users' profiles, 'Messages' link on the navigation bar, etc.)
  
