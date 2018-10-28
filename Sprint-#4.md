@@ -4,5 +4,5 @@
 * **Description:** ...
 * **Tasks:**
   * Extend the database to support user-to-user messaging
-  * Create the front end (
+  * Create the front end ('Message' button on users' profiles, 'Messages' link on the navigation bar, etc.)
  
