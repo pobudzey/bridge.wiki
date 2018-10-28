@@ -3,4 +3,6 @@
 * **Priority:** High
 * **Description:** ...
 * **Tasks:**
-  * Add a 'Message' button to users' profiles
+  * Extend the database to support user-to-user messaging
+  * Create the front end (
+ 
