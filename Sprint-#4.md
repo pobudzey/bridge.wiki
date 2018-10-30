@@ -1,7 +1,7 @@
 ## As a user, I can privately message another user.
 * **SP:** 5
 * **Priority:** High
-* **Description:**
+* **Description:** A user can navigate to another user's profile and click on a 'Message' button which will open a pop-up window. The user will then be able to compose a message and click on 'Send message' to send it. The recipient of a message is able to view all messages sent to him by clicking the 'Messages' link in the navigation bar.
 * **Tasks:**
   * Extend the database to support user-to-user messaging ([Issue #50](https://github.com/pobudzey/bridge/issues/50))
   * Create the front end ('Message' button on users' profiles, 'Messages' link on the navigation bar, etc.) ([Issue #51](https://github.com/pobudzey/bridge/issues/51))
