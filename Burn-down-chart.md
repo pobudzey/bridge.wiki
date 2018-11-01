@@ -7,6 +7,5 @@
 
 This burndown chart is based on ideal conditions.
 
-No real time data was added, since we just started using story points in the last sprint.
+<img width="372" alt="capture" src="https://user-images.githubusercontent.com/39305283/47831562-7c34b880-dd67-11e8-9668-6db0cbf5354f.PNG">
 
-<img width="500" alt="capture" src="https://user-images.githubusercontent.com/39305283/47126874-9c895100-d258-11e8-86d7-b2d152b73f15.PNG">
