@@ -2,7 +2,7 @@
 
 Date: 29/10/2018
 
-Time: 2:30 am to 3:00 pm
+Time: 2:30 pm to 3:00 pm
 
 Members present: Maxim, Badreddine, Marc and Jesse
 
