@@ -13,6 +13,8 @@
 * **Tasks:**
   * Add new more detailled information for the user profile.
 ***
+
+
 ## Planned user stories for Sprint #5
 * As a user, I can search for a particular post using a keyword.
 * As a user, I can sort posts by number of likes or dislikes.
