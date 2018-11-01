@@ -13,3 +13,6 @@ Type: In-person
 Discuss the progress made by each team member on his part
 
 Talk about what should be fixed before the sprint 3 deadline
+
+## Notes
+
