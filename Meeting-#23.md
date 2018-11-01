@@ -9,7 +9,7 @@ Members present: Maxim, Badreddine, Marc and Jesse
 Type: Audio
 
 ## Objectives
-Talk about the progress in the 
+Talk about the progress in the front end of the user model and expectations for the like/dislike feature
 
 ## Notes
-* Unit testing should have a test for the login and the logout functionality.
+Post can be only liked or disliked once, if liked, dislike stays at 0 and if it is disliked after being liked, the dislike number increments to 1 and the like number decrements to 0.
