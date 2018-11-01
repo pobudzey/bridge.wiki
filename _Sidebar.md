@@ -24,4 +24,8 @@
   * [Meeting #16](https://github.com/pobudzey/bridge/wiki/Meeting-%2316)
   * [Meeting #17](https://github.com/pobudzey/bridge/wiki/Meeting-%2317)
   * [Meeting #18](https://github.com/pobudzey/bridge/wiki/Meeting-%2318)
+  * [Meeting #19](https://github.com/pobudzey/bridge/wiki/Meeting-%2319)
+  * [Meeting #20](https://github.com/pobudzey/bridge/wiki/Meeting-%2320)
+  * [Meeting #21](https://github.com/pobudzey/bridge/wiki/Meeting-%2321)
+
 
