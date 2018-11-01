@@ -22,6 +22,14 @@
   * Add a functional like/dislike button for every post.
 ***
 
+## As a user, I can perform unit testing on the login and logout page.
+* **SP:** 3
+* **Priority:** High
+* **Description:** From the terminal, by putting python tests.py, the user can perform the unit tests to make sure that the login and logout work as expected  
+* **Tasks:**
+  * Add unit testing for login and logout on tests.py.
+***
+
 ## Planned user stories for Sprint #5
 * As a user, I can search for a particular post using a keyword.
 * As a user, I can sort posts by number of likes or dislikes.
