@@ -9,17 +9,17 @@
 ## As a user, I can edit my profile information.
 * **SP:** 3
 * **Priority:** High
-* **Description:** A logged in user is able to click on a button called 'Profile' located on the navigation bar. This effectively redirects the user to his profile page where he can see information about his own profile. New information will be added such as profile picture, private message button, activity features, follow user, phone number, email, gender, date of birth and adress. 
+* **Description:** A logged in user is able to click on a button called 'Profile' located on the navigation bar. This effectively redirects the user to his profile page where he can see information about his own profile. New information will be added such as profile picture, private message button, activity features, follow user, phone number, email, gender, date of birth and address. 
 * **Tasks:**
-  * Add new more detailled information for the user profile.
+  * Add new more detailed information for the user profile.
 ***
 
 ## As a user, I can like and dislike my post or another user's post.
 * **SP:** 3
 * **Priority:** High
-* **Description:** When the user  
+* **Description:** When the user is logged in and redirected to the home page, he can like and dislike his own post or another user's post. He can like or dislike a post only once. If the user likes a post and then chooses to dislike it, the number associated with the dislike button increments to 1 and the number associated with the like button decrements from 1 to 0. This should be the case on every post.  
 * **Tasks:**
-  * Add a like/dislike button for every post.
+  * Add a functional like/dislike button for every post.
 ***
 
 ## Planned user stories for Sprint #5
