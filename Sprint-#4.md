@@ -14,6 +14,13 @@
   * Add new more detailled information for the user profile.
 ***
 
+## As a user, I can like and dislike my post or another user's post.
+* **SP:** 3
+* **Priority:** High
+* **Description:** When the user  
+* **Tasks:**
+  * Add a like/dislike button for every post.
+***
 
 ## Planned user stories for Sprint #5
 * As a user, I can search for a particular post using a keyword.
