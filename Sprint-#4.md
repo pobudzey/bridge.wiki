@@ -12,3 +12,9 @@
 * **Description:** A logged in user is able to click on a button called 'Profile' located on the navigation bar. This effectively redirects the user to his profile page where he can see information about his own profile. New information will be added such as profile picture, private message button, activity features, follow user, phone number, email, gender, date of birth and adress. 
 * **Tasks:**
   * Add new more detailled information for the user profile.
+***
+## Planned user stories for Sprint #5
+* As a user, I can search for a particular post using a keyword.
+* As a user, I can sort posts by number of likes or dislikes.
+* As a user, I can explore the home page with a pagination feature.
+
