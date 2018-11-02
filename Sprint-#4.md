@@ -11,6 +11,7 @@
 * **Description:**...
 * **Tasks:**
   * Extend the Post database model to include the URL and the filename of the associated image ([Issue #63](https://github.com/pobudzey/bridge/issues/63))
+  * Modify the front end of the post submission form to accommodate image uploading
 ## As a user, I can edit my profile information.
 * **SP:** 3
 * **Priority:** High
