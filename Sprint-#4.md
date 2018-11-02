@@ -5,7 +5,12 @@
 * **Tasks:**
   * Extend the database to support user-to-user messaging ([Issue #50](https://github.com/pobudzey/bridge/issues/50))
   * Create the front end ('Message' button on users' profiles, 'Messages' link on the navigation bar, etc.) ([Issue #51](https://github.com/pobudzey/bridge/issues/51))
- 
+## As a user, I can post an image.
+* **SP:** 3
+* **Priority:** High
+* **Description:**...
+* **Tasks:**
+  * Extend the Post database model to include the URL and the filename of the associated image.
 ## As a user, I can edit my profile information.
 * **SP:** 3
 * **Priority:** High
