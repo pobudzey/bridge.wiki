@@ -7,4 +7,4 @@
   * Create the front end to accommodate group creation and the main functionalities of groups (display of group posts, adding/removing members, etc.) ([Issue #70](https://github.com/pobudzey/bridge/issues/70))
 ***
 ## ER Model
-(![er_model 1](https://user-images.githubusercontent.com/43392224/48583438-24fd1f00-e8f5-11e8-8388-8f169a3993b5.png))
+(![er_model 1](https://user-images.githubusercontent.com/43392224/48583438-24fd1f00-e8f5-11e8-8388-8f169a3993b5.png)
