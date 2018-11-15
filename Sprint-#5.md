@@ -3,5 +3,5 @@
 * **Priority:** High
 * **Description:** ...
 * **Tasks:**
-  * Extend the database to support groups ([Issue #69])(https://github.com/pobudzey/bridge/issues/69)
+  * Extend the database to support groups ([Issue #69](https://github.com/pobudzey/bridge/issues/69))
   * 
