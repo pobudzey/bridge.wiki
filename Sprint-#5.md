@@ -1,7 +1,7 @@
 ## As a user, I can create a group.
 * **SP:** 8
 * **Priority:** High
-* **Description:** ...
+* **Description:** On the left side of the front page, a list of groups the user belongs to is displayed. A plus sign button is present which allows the creation of a group through a pop-up window. Clicking on a particular group redirects the user to the group page where the user is presented with a tab menu, allowing him to navigate through the various content groups (Discussion, Members, About, Settings).
 * **Tasks:**
   * Extend the database to support groups ([Issue #69](https://github.com/pobudzey/bridge/issues/69))
   * Create the front end to accommodate group creation and the main functionalities of groups (display of group posts, adding/removing members, etc.) ([Issue #70](https://github.com/pobudzey/bridge/issues/70))
