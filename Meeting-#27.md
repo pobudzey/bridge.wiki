@@ -13,4 +13,4 @@ Type: Audio (online)
 
 ## Notes
 * Bad: Added image uploading fields to the database.
-  Marc: Still stuck with like/dislike (incrementation happens in all posts at the same time)
+* Marc: Still stuck with like/dislike (incrementation happens in all posts at the same time)
