@@ -1,5 +1,5 @@
 ## Details
-Date: 06/11/2018
+Date: 05/11/2018
 
 Time: 8:30 pm to 9:00 pm
 
