@@ -5,6 +5,8 @@ Time: 12:00 am to 12:30 pm
 
 Members present: Maxim, Badreddine and Marc
 
+Scrum master: Maxim
+
 Type: In-person
 ## Objectives
 * Discuss the progress of each team member and address any issues encountered
