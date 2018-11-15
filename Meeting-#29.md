@@ -1,7 +1,7 @@
 ## Details
 Date: 06/11/2018
 
-Time: 11:30 am to 12:00 pm
+Time: 8:30 pm to 9:00 pm
 
 Members present: Maxim, Badreddine and Marc
 
