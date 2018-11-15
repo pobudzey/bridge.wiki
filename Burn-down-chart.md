@@ -8,10 +8,10 @@
 This burndown chart is based on ideal conditions.
 
 Sprint 4
-
 <img width="500" alt="capture" src="https://user-images.githubusercontent.com/39305283/47831562-7c34b880-dd67-11e8-9668-6db0cbf5354f.PNG">
 
 Sprint 5
-![image](https://user-images.githubusercontent.com/39305283/48527358-e44fc800-e858-11e8-8b67-0f3c0040a83b.png)
+<img width="500" alt="capture" src="https://user-images.githubusercontent.com/39305283/48527476-47415f00-e859-11e8-8f0f-69823b1ef888.PNG">
+
 
 
