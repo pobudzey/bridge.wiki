@@ -8,3 +8,8 @@
 ***
 ## ER Model
 ![er_model 1](https://user-images.githubusercontent.com/43392224/48583438-24fd1f00-e8f5-11e8-8388-8f169a3993b5.png)
+***
+## Plan for Sprint #6
+* Finished all uncompleted features before the demo
+* Add pagination (to avoid scrolling through long lists of posts)
+* Ability to tag users in posts (the tagged user must receive an notification)
