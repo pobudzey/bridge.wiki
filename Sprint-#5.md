@@ -5,7 +5,6 @@
 * **Tasks:**
   * Extend the database to support groups ([Issue #69](https://github.com/pobudzey/bridge/issues/69))
   * Create the front end to accommodate group creation and the main functionalities of groups (display of group posts, adding/removing members, etc.) ([Issue #70](https://github.com/pobudzey/bridge/issues/70))
-***
 ## As a user, I can post an image.
 * **SP:** 3
 * **Priority:** High
