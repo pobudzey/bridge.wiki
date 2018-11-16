@@ -21,7 +21,7 @@
   * Add a functional like/dislike button for every post.
 ***
 
-## ER Model
+## ER Model (as of commit #553b55d)
 ![er_model 1](https://user-images.githubusercontent.com/43392224/48583438-24fd1f00-e8f5-11e8-8388-8f169a3993b5.png)
 ***
 ## Plan for Sprint #6
