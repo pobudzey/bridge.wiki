@@ -6,6 +6,22 @@
   * Extend the database to support groups ([Issue #69](https://github.com/pobudzey/bridge/issues/69))
   * Create the front end to accommodate group creation and the main functionalities of groups (display of group posts, adding/removing members, etc.) ([Issue #70](https://github.com/pobudzey/bridge/issues/70))
 ***
+## As a user, I can post an image.
+* **SP:** 3
+* **Priority:** High
+* **Description:**...
+* **Tasks:**
+  * Extend the Post database model to include the URL and the filename of the associated image ([Issue #63](https://github.com/pobudzey/bridge/issues/63))
+  * Modify the front end of the post submission form to accommodate image uploading ([Issue #64](https://github.com/pobudzey/bridge/issues/64))
+
+## As a user, I can like and dislike my post or another user's post.
+* **SP:** 3
+* **Priority:** High
+* **Description:** When the user is logged in and redirected to the home page, he can like and dislike his own post or another user's post. He can like or dislike a post only once. If the user likes a post and then chooses to dislike it, the number associated with the dislike button increments to 1 and the number associated with the like button decrements from 1 to 0. This should be the case on every post.  
+* **Tasks:**
+  * Add a functional like/dislike button for every post.
+***
+
 ## ER Model
 ![er_model 1](https://user-images.githubusercontent.com/43392224/48583438-24fd1f00-e8f5-11e8-8388-8f169a3993b5.png)
 ***
