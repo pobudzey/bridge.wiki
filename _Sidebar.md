@@ -6,6 +6,7 @@
   * [Sprint #3](https://github.com/pobudzey/bridge/wiki/Sprint-%233)
   * [Sprint #4](https://github.com/pobudzey/bridge/wiki/Sprint-%234)
   * [Sprint #5](https://github.com/pobudzey/bridge/wiki/Sprint-%235)
+  * [Sprint #6](https://github.com/pobudzey/bridge/wiki/Sprint-%236)
 * Meetings
   * [Meeting #1](https://github.com/pobudzey/bridge/wiki/Meeting-%231)
   * [Meeting #2](https://github.com/pobudzey/bridge/wiki/Meeting-%232)
