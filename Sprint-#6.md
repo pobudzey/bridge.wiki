@@ -11,3 +11,5 @@
 * **Priority:** High
 * **Description:** Each post has an associated reply button (an arrow icon). Clicking on this button opens a pop-up window in which the user can compose a comment. Once the comment is submitted, the comment is displayed chronologically under the respective post.
 * **Tasks:**
+ * Update the database to include a one-to-many relationship between posts and comments
+ * Create the front end to allow composing a comment and displaying comments under every post
