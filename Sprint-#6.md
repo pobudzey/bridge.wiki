@@ -5,3 +5,5 @@
 * **Tasks:**
   * Modify the Post database model to include the number of likes and dislikes ([Issue #75](https://github.com/pobudzey/bridge/issues/75))
   * Add a like and dislike button to each post ([Issue #76](https://github.com/pobudzey/bridge/issues/76))
+
+## As a user, I can comment on a post.
