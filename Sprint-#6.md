@@ -7,3 +7,7 @@
   * Add a like and dislike button to each post ([Issue #76](https://github.com/pobudzey/bridge/issues/76))
 
 ## As a user, I can comment on a post.
+* **SP:** 5
+* **Priority:** High
+* **Description:** Each post has an associated reply button (an arrow icon). Clicking on this button opens a pop-up window in which the user can compose a comment. Once the comment is submitted, the comment is displayed chronologically under the respective post.
+* **Tasks:**
