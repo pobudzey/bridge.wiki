@@ -20,4 +20,4 @@
 * **Description:** In addition to being able to post text as part of the post, a user can click on the 'Browse' button and select a photo from his local drive. When the post is submitted, the image is displayed inside the post, either on its own, or following the text.
 * **Tasks:**
   * Update the database to include one image (optionally) to each post ([Issue #81](https://github.com/pobudzey/bridge/issues/81))
-  * Create the front end to display the associated image of post and give the option of attaching an image to a post
+  * Create the front end to display the associated image of post and give the option of attaching an image to a post ([Issue #82](https://github.com/pobudzey/bridge/issues/82))
